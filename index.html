@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ignite n Watch</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #0d0d0d;
+    --fg: #f2f2f2;
+    --muted: #a3a3a3;
+    --accent: #d94f2b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    text-align: center;
+    padding: 2rem 1.25rem;
+  }
+  img.logo {
+    width: min(220px, 60vw);
+    height: auto;
+    margin-bottom: 1.5rem;
+  }
+  h1 {
+    font-size: 2rem;
+    letter-spacing: 0.02em;
+    margin: 0 0 0.5rem;
+  }
+  p.tagline {
+    color: var(--muted);
+    font-size: 1.05rem;
+    max-width: 32rem;
+    margin: 0 0 2rem;
+  }
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 22rem;
+  }
+  a.btn {
+    display: block;
+    padding: 0.9rem 1.25rem;
+    border-radius: 0.6rem;
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid #333;
+    color: var(--fg);
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+  a.btn:hover {
+    border-color: var(--accent);
+    background: #1a1a1a;
+  }
+  a.btn.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  a.btn.primary:hover {
+    background: #c2431f;
+  }
+  footer {
+    margin-top: 3rem;
+    font-size: 0.8rem;
+    color: #666;
+  }
+  footer a {
+    color: #666;
+  }
+</style>
+</head>
+<body>
+  <img class="logo" src="logo.png" alt="Ignite n Watch logo">
+  <h1>Ignite n Watch</h1>
+  <p class="tagline">Let your light shine and watch the world change.</p>
+  <div class="links">
+    <a class="btn primary" href="https://www.etsy.com/shop/IgniteNWatch" target="_blank" rel="noopener">Shop on Etsy</a>
+    <a class="btn" href="https://www.pinterest.com/IgniteNWatch/" target="_blank" rel="noopener">Pinterest</a>
+    <a class="btn" href="https://bsky.app/profile/ignitenwatch.bsky.social" target="_blank" rel="noopener">Bluesky</a>
+  </div>
+  <footer>
+    &copy; 2026 Ignite n Watch &middot; <a href="privacy-policy.html">Privacy Policy</a>
+  </footer>
+</body>
+</html>
